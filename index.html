@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZIVA Growth & Trust: concept prototype</title>
+<meta name="claude:search" content="Interactive concept prototype for an independent product proposal around a distributor assistant: activation path, assistant, practice, investor context workspace and growth insights. All data is fictional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F6F8FC;--s:#fff;--ink:#16233B;--mu:#5A6A83;--ln:#E1E7F0;--bl:#2B6BE4;--bt:#EAF1FD;--ok:#1E8A5A;--okt:#E6F4EC;--am:#9A6A12;--amt:#FBF1DC;--font:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--font)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 48px}
+.ban{background:var(--amt);color:#6b4a0c;font-size:13px;padding:8px 16px;text-align:center;border-bottom:1px solid #EBD9AE}
+header{padding:22px 0 8px}h1{font-size:22px;margin:0 0 2px;font-weight:600}header p{margin:0;color:var(--mu)}
+nav{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--ln);margin:14px 0 20px;scrollbar-width:thin}
+nav button{flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:10px 12px;font:500 14px var(--font);color:var(--mu);cursor:pointer}
+nav button[aria-selected=true]{color:var(--bl);border-color:var(--bl)}
+nav button:focus-visible,.b:focus-visible,.chip:focus-visible,input:focus-visible{outline:2px solid var(--bl);outline-offset:2px}
+section{display:none}section.on{display:block}
+h2{font-size:18px;margin:0 0 4px;font-weight:600}h3{font-size:15px;margin:0 0 6px;font-weight:600}
+.sub{color:var(--mu);margin:0 0 16px;max-width:68ch}
+.grid{display:grid;gap:20px;grid-template-columns:1.5fr 1fr}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.pn{background:var(--s);border:1px solid var(--ln);border-radius:10px;padding:16px}
+.tag{display:inline-block;font-size:12px;font-weight:500;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.ex{background:#EEF0F4;color:#4a5568}.cn{background:var(--bt);color:#1D50B5}.nw{background:var(--okt);color:#176B47}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--ln);vertical-align:top}th{font-weight:500;color:var(--mu);font-size:13px}
+.scroll{overflow-x:auto}
+.b{font:500 14px var(--font);border-radius:8px;border:1px solid var(--bl);background:var(--bl);color:#fff;padding:8px 14px;cursor:pointer}
+.b.g{background:var(--s);color:var(--bl)}.b[disabled]{opacity:.5;cursor:default}
+.chip{font:14px var(--font);background:var(--s);border:1px solid var(--ln);border-radius:99px;padding:6px 12px;cursor:pointer;margin:0 6px 6px 0}
+.chip:hover{border-color:var(--bl)}
+.bar{height:8px;background:var(--ln);border-radius:9px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--bl);width:0;transition:width .25s}
+.st{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--ln)}.st:last-child{border:0}
+.st input{margin-top:4px;width:18px;height:18px;accent-color:var(--bl)}.st small{color:var(--mu);display:block}
+.note{font-size:13px;color:var(--mu);margin-top:10px}
+.out{background:var(--bt);border-radius:10px;padding:14px;margin-top:12px;min-height:60px}
+.out .src{font-size:13px;color:var(--mu);margin-top:8px}
+.rev{display:inline-block;background:var(--amt);color:var(--am);font-size:12px;padding:2px 8px;border-radius:6px;font-weight:500}
+.msg{padding:10px 12px;border-radius:10px;margin:8px 0;max-width:90%}.inv{background:#EEF0F4}.me{background:var(--bt);margin-left:auto}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}
+.fb{margin-top:12px;border-left:3px solid var(--ok);padding:4px 12px}
+.sw{position:relative;display:inline-block;width:38px;height:22px;flex:none}.sw input{opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1}
+.sw span{position:absolute;inset:0;background:#C6CFDC;border-radius:99px;transition:.2s}.sw span:before{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.sw input:checked+span{background:var(--bl)}.sw input:checked+span:before{transform:translateX(16px)}.sw input:focus-visible+span{outline:2px solid var(--bl);outline-offset:2px}
+.it{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}.it small{color:var(--mu);display:block}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:8px;overflow:hidden;margin-bottom:14px}
+.seg button{border:0;background:var(--s);padding:8px 14px;font:500 14px var(--font);cursor:pointer;color:var(--mu)}.seg button[aria-pressed=true]{background:var(--bt);color:var(--bl)}
+.invv{background:#FFFDF7;border:1px solid #EFE3C2;border-radius:14px;padding:20px;font-size:17px}.invv h3{font-size:19px}
+.invv .it{padding:14px 0}.invv .b{font-size:15px;padding:10px 14px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.hide{display:none!important}
+footer{margin-top:28px;color:var(--mu);font-size:13px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ban">Independent concept prototype. Not an official ZFunds product. All people, numbers and screens are <b>fictional</b>.</div>
+<div class="wrap">
+<header><h1>ZIVA: Distributor Growth &amp; Trust Experience</h1><p>Distributor-facing app, with one small investor-facing view. Each module is marked as existing, connecting existing parts, or newly proposed.</p></header>
+<nav role="tablist" id="nav"></nav>
+
+<section id="overview"><h2>Product overview</h2>
+<p class="sub">The concept is a layer around what ZFunds already offers, not a bigger product. Existing ZIVA and ZLearn capabilities come from public sources; the rest are hypotheses to validate.</p>
+<div class="pn scroll"><table>
+<tr><th>Capability</th><th>Status</th><th>What changes for the distributor</th></tr>
+<tr><td>Smart Activation</td><td><span class="tag cn">Connect</span></td><td>One personalised path from certificate to first client, using ZLearn and ZIVA</td></tr>
+<tr><td>AI Learning &amp; Practice</td><td><span class="tag cn">Extend</span></td><td>Mock calls matched to gaps, scored on a visible rubric, linked to lessons</td></tr>
+<tr><td>Everyday Productivity</td><td><span class="tag ex">Exists today</span></td><td>Proposals, notes, research already exist; they receive consented context</td></tr>
+<tr><td>Life &amp; Trust</td><td><span class="tag nw">New hypothesis</span></td><td>Investor-owned context so each meeting starts from the person, not just the portfolio</td></tr>
+<tr><td>Growth Intelligence</td><td><span class="tag nw">New hypothesis</span></td><td>Shows where distributors stall so human support goes there</td></tr>
+</table></div>
+<p class="note">Design rule: ZIVA drafts and explains; the distributor decides and sends. Nothing reaches an investor without approval.</p></section>
+
+<section id="activation"><h2>Activation journey <span class="tag cn">Connect</span></h2>
+<p class="sub">Asha (fictional) passed her NISM exam six days ago. The path shows why each step is there and when a person will help.</p>
+<div class="grid"><div class="pn">
+<strong id="pc">0 of 5 done</strong><div class="bar"><i id="pb"></i></div><div id="steps"></div>
+<p class="note">Skipping is always allowed. Experienced distributors start at meeting preparation.</p></div>
+<div class="pn"><h3>Why this path</h3><p>Your check showed: new to client meetings, prefers Hindi, no investors yet.</p><h3>Human support</h3><p>Relationship manager call booked Thursday, after your first practice session.</p><h3>First meaningful activity</h3><p>First investor profile created and first meeting held.</p></div></div></section>
+
+<section id="ziva"><h2>ZIVA assistant <span class="tag ex">Exists today</span><span class="tag cn">with new context</span></h2>
+<p class="sub">A work companion that knows which meeting you are preparing for. Outputs show their sources and wait for your review.</p>
+<div class="pn"><div><strong>Next meeting:</strong> Mr. R. K. Singh (fictional), Thursday 11:00</div><p style="margin:10px 0 6px">
+<button class="chip" data-z="brief">Prepare my meeting</button><button class="chip" data-z="explain">Explain the portfolio simply (Hindi)</button><button class="chip" data-z="follow">Draft a follow-up</button></p>
+<div class="out" id="zo" aria-live="polite">Choose a task. Nothing is sent to anyone.</div></div></section>
+
+<section id="learn"><h2>Learning &amp; practice <span class="tag cn">Extend</span></h2>
+<p class="sub">Mock call with a fictional investor. Feedback uses a visible rubric and points to one lesson.</p>
+<div class="pn"><h3>Scenario: retired investor worried about income</h3>
+<div class="msg inv">“I retired last year. Markets are falling and I keep thinking the money will run out.”</div>
+<p style="margin:8px 0 4px"><strong>How do you respond?</strong></p>
+<button class="b g opt" data-r="0">“Don't worry, the market always recovers and you will be fine.”</button>
+<button class="b g opt" data-r="1">“That sounds stressful. Can you tell me what monthly amount you need, and what worries you most?”</button>
+<button class="b g opt" data-r="2">“Equity funds have returned 12% a year, so your income is safe.”</button>
+<div id="fb"></div></div></section>
+
+<section id="trust"><h2>Life &amp; Trust <span class="tag nw">New hypothesis</span></h2>
+<p class="sub">The investor owns what is noted. ZIVA uses only items the investor agreed to, and only to prepare the distributor.</p>
+<div class="seg" role="group" aria-label="Choose view"><button id="vd" aria-pressed="true">Distributor view</button><button id="vi" aria-pressed="false">Investor view</button></div>
+<div id="dv" class="grid"><div class="pn"><h3>Mr. R. K. Singh, retired Army officer (fictional)</h3><div id="items"></div>
+<p class="note">Each note records who said it and when. Items without agreement are never used in a brief.</p></div>
+<div class="pn"><h3>Meeting brief</h3><button class="b" id="gb">Generate brief</button><div class="out" id="bo" aria-live="polite">Brief uses agreed items only.</div>
+<p class="note">ZIVA suggests questions and facts. It does not recommend what to buy, sell or switch.</p></div></div>
+<div id="iv" class="invv hide"><h3>What your adviser has noted about you</h3><p>You can change or remove anything. Only your adviser sees this.</p><div id="iitems"></div></div></section>
+
+<section id="growth"><h2>Distributor growth insights <span class="tag nw">New hypothesis</span></h2>
+<p class="sub">For the relationship manager, and for each distributor to see their own progress first. Used to direct support, never to rank people.</p>
+<div class="pn scroll"><table><tr><th>Distributor (fictional)</th><th>Stage</th><th>Practice sessions</th><th>Signal</th><th>Suggested support</th></tr>
+<tr><td>Asha V.</td><td>Practising</td><td>2</td><td><span class="dot" style="background:var(--ok)"></span>On track</td><td>Checkpoint call Thursday</td></tr>
+<tr><td>Imran K.</td><td>Certified, no client yet</td><td>0</td><td><span class="dot" style="background:var(--am)"></span>Stalled 18 days</td><td>Call: ask what blocked the first client</td></tr>
+<tr><td>Savita D.</td><td>Active</td><td>5</td><td><span class="dot" style="background:var(--am)"></span>Repeated status checks on payments</td><td>Share payment-status guide; flag to product</td></tr>
+<tr><td>Rakesh T.</td><td>Established</td><td>1</td><td><span class="dot" style="background:var(--ok)"></span>Using meeting briefs</td><td>None</td></tr>
+</table></div>
+<p class="note">Every signal can be marked “not accurate” by the distributor. Friction signals also feed product fixes.</p></section>
+
+<footer>Prototype for discussion. Sources and evidence levels are in ZIVA_Product_Strategy.md. Existing ZFunds features are described from public sources only.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const tabs=[["overview","Overview"],["activation","Activation"],["ziva","ZIVA assistant"],["learn","Learn & practice"],["trust","Life & Trust"],["growth","Growth insights"]];
+const nav=$("#nav");
+tabs.forEach(([id,l],i)=>{const b=document.createElement("button");b.textContent=l;b.setAttribute("role","tab");b.setAttribute("aria-selected",i==0);b.onclick=()=>show(id);b.dataset.id=id;nav.append(b)});
+function show(id){$$("section").forEach(s=>s.classList.toggle("on",s.id==id));$$("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.id==id));history.replaceState(null,"","#"+id)}
+show(location.hash.slice(1)&&$("#"+location.hash.slice(1))?location.hash.slice(1):"overview");
+
+const steps=[["Tell us about your experience","2-minute check. Shapes the rest of the path."],["Revisit 2 ZLearn lessons","Client conversations and behavioural finance (from your check)."],["Practise a first meeting with ZIVA","Mock call with a first-time investor, in Hindi."],["Create your first investor profile","With a family member or friend, to learn the flow."],["Prepare and hold your first meeting","ZIVA prepares a checklist; your RM is available."]];
+const sd=$("#steps");steps.forEach((s,i)=>{const d=document.createElement("label");d.className="st";d.innerHTML=`<input type="checkbox"><span><strong>${s[0]}</strong><small>${s[1]}</small></span>`;d.querySelector("input").onchange=upd;sd.append(d)});
+function upd(){const n=$$("#steps input:checked").length;$("#pc").textContent=n+" of 5 done";$("#pb").style.width=n*20+"%"}
+
+const Z={brief:`<strong>Meeting brief</strong><p>Last meeting: asked about monthly income; noted worry about markets. Open commitment: share a simple explanation of how SIP withdrawals work, due Friday.</p><p>Suggested questions: What monthly amount do you need? What would make you comfortable during a fall?</p><span class="rev">Review before use</span><div class="src">Based on: call notes (12 Nov), agreed life-context items (2 of 3), portfolio data as of today. Not included: 1 item without agreement.</div>`,
+explain:`<strong>सरल भाषा में सारांश (draft)</strong><p>आपका पैसा तीन हिस्सों में है: ज़्यादातर सुरक्षित फंड में और कुछ हिस्सा बढ़ने वाले फंड में। बाज़ार गिरने पर बढ़ने वाला हिस्सा कुछ समय के लिए कम दिख सकता है।</p><span class="rev">Review before use</span><div class="src">Based on: portfolio holdings as of today. Unverified: nothing about future returns is stated. Language check: please read before sharing.</div>`,
+follow:`<strong>Follow-up message (draft)</strong><p>Namaste Singh ji, thank you for your time on Thursday. As promised, I will share a short note on how monthly withdrawals work. Please tell me if you would like to talk it through.</p><span class="rev">Review before use. Not sent</span><div class="src">Based on: your open commitment. You edit and send it yourself.</div>`};
+$$("[data-z]").forEach(b=>b.onclick=()=>$("#zo").innerHTML=Z[b.dataset.z]);
+
+const R=[["Listening: weak. Risk honesty: weak.","Reassurance without listening, and a promise (“you will be fine”) that no one can make.","Revisit ZLearn: client communication and honest risk talk."],["Listening: strong. Plain language: strong. Risk honesty: strong.","You named the feeling, then asked for the monthly need and the worry. That is the information the next step depends on.","Next: practise explaining what happens in a market fall."],["Risk honesty: unsafe.","Quoting a past return as a promise of income is misleading. Mark as needs coaching.","Revisit ZLearn: compliance and fair communication."]];
+$$("[data-r]").forEach(b=>b.onclick=()=>{const r=R[b.dataset.r];$("#fb").innerHTML=`<div class="fb"><strong>${r[0]}</strong><p>${r[1]}</p><p>${r[2]}</p><button class="b g" onclick="location.reload()">Try again</button></div>`});
+
+const I=[["Wants predictable monthly income","Said by investor, 12 Nov",1],["Worried money may not last","Said by investor, 12 Nov",1],["Daughter's wedding in 2028","Said by investor, 3 Dec",0]];
+const it=$("#items"),ii=$("#iitems");
+I.forEach((x,i)=>{const d=document.createElement("div");d.className="it";d.innerHTML=`<span>${x[0]}<small>${x[1]}</small></span><label class="sw"><input type="checkbox" ${x[2]?"checked":""} aria-label="Investor agreed to use: ${x[0]}"><span></span></label>`;d.querySelector("input").onchange=e=>{I[i][2]=e.target.checked?1:0};it.append(d);
+const v=document.createElement("div");v.className="it";v.id="v"+i;v.innerHTML=`<span>${x[0]}</span><span><button class="b g" onclick="this.closest('.it').querySelector('span').textContent='Marked for correction. Your adviser will confirm with you.';">Correct</button> <button class="b g" onclick="rm(${i})">Remove</button></span>`;ii.append(v)});
+function rm(i){I[i][2]=0;$("#v"+i).classList.add("hide");$$("#items input")[i].checked=false;$$("#items input")[i].disabled=true}
+$("#gb").onclick=()=>{const a=I.filter(x=>x[2]),n=I.length-a.length;$("#bo").innerHTML=a.length?`<strong>Brief</strong><ul>${a.map(x=>`<li>${x[0]} <small>(${x[1]})</small></li>`).join("")}</ul><p>Suggested questions: What monthly amount do you need? What would help you feel comfortable if markets fall?</p><div class="src">${n} item${n==1?"":"s"} not included (no agreement). <span class="rev">Review before use</span></div>`:`No agreed items. The brief will use portfolio data only.`};
+const sv=m=>{$("#dv").classList.toggle("hide",m);$("#iv").classList.toggle("hide",!m);$("#vd").setAttribute("aria-pressed",!m);$("#vi").setAttribute("aria-pressed",m)};
+$("#vd").onclick=()=>sv(false);$("#vi").onclick=()=>sv(true);
+</script>
+</body>
+</html>
