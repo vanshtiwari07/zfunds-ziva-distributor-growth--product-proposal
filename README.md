@@ -1,3 +1,7 @@
+> Independent concept by Vansh Tiwari. Not affiliated with or endorsed by ZFunds. Based on public sources and my own observations. All prototype data is fictional.
+
+**Live prototype:** https://vanshtiwari07.github.io/zfunds-ziva-distributor-growth--product-proposal/
+
 # ZIVA — Distributor Growth & Trust Experience
 
 An independent product proposal built from public research on ZFunds. **It is not an official ZFunds product, and it does not claim any ZFunds feature is missing.** Evidence reviewed up to 20 December 2026.
@@ -11,7 +15,7 @@ An independent product proposal built from public research on ZFunds. **It is no
 | `ZIVA_Roadmap.md` | Prioritisation and phased plan, with the smallest useful first release |
 | `ZIVA_Metrics.md` | Metric definitions and measurement framework (no invented baselines) |
 | `ZIVA_Research_Gaps.md` | Unknowns, assumptions, kill criteria, observation protocol, validation plan |
-| `prototype/index.html` | Interactive prototype with six screens and fictional data |
+| index.html | Interactive prototype with six screens and fictional data |
 
 Suggested reading order: Strategy §1 and §6, then the prototype, then Roadmap, then Research Gaps.
 
